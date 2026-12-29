@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senbonai/.github/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/banner-light.svg" width="100%" alt="Senbonzakura. See inside the model. Then change it.">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senbonai/.github/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/banner-light.svg" width="100%" alt="Senbonzakura. See inside the model. Then change it.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://www.senbon.dev"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-website.svg" alt="Website: www.senbon.dev"></a>
