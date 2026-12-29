@@ -10,7 +10,7 @@
   <a href="https://www.senbon.dev"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-website.svg" alt="Website: www.senbon.dev"></a>
   <a href="https://x.com/senbonai"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-x.svg" alt="X: @senbonai"></a>
   <a href="https://www.linkedin.com/company/senbon-ai"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-linkedin.svg" alt="LinkedIn: Senbonzakura"></a>
-  <a href="https://huggingface.co/senbonzakura-ai"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-huggingface.svg" alt="Hugging Face: senbonai"></a>
+  <a href="https://huggingface.co/senbonzakura-ai"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-huggingface.svg" alt="Hugging Face: senbonzakura-ai"></a>
   <br>
   <a href="mailto:hello@senbon.dev"><img src="https://raw.githubusercontent.com/senbonai/.github/main/assets/badge-email.svg" alt="Email: hello@senbon.dev"></a>
 </p>
@@ -24,7 +24,7 @@ A desktop workshop for open weight models. Measure refusals, find the layers res
 - Website: [www.senbon.dev](https://www.senbon.dev)
 - X: [@senbonai](https://x.com/senbonai)
 - LinkedIn: [Senbonzakura](https://www.linkedin.com/company/senbon-ai)
-- Hugging Face: [senbonai](https://huggingface.co/senbonzakura-ai)
+- Hugging Face: [senbonzakura-ai](https://huggingface.co/senbonzakura-ai)
 - Email: [hello@senbon.dev](mailto:hello@senbon.dev), read by a human, eventually
 
 ## Runs on
